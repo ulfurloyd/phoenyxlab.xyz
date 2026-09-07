@@ -46,4 +46,4 @@ some of the tech currently used:
 ## current status
 
 phoenyxlab is an ongoing project that continuously evolves as I learn new technologies and refine existing workflows.
-new services, automation, and infrastructure improvements are added regularly as the platform grows.
+as of now, the lab is pretty stable. services work smoothly, and Renovate's PRs are actively merged to keep it up to date.
