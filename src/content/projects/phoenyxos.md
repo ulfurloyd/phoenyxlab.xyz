@@ -1,20 +1,18 @@
 ---
-title: phoenyx
-description: personal dotfiles repo
-github: https://github.com/ulfurloyd/phoenyx
+title: phoenyxos
+description: declarative nixos configuration
+github: https://github.com/ulfurloyd/phoenyxos
 featured: true
 order: 2
 ---
 
-phoenyx combines dotfiles, application configuration, and system automation into a single source of truth for my workstation. the project is designed to make my environment reproducible across multiple machines while remaining easy to maintain and extend.
-
-rather than treating dotfiles as a collection of config files, phoenyx treats system setup as a repeatable process.
+phoenyxos is my NixOS configuration built with flakes, flake-parts and a modular structure.
 
 ## goals
 
 primary goals include:
 
-- reproducible workstation configuration
+- reproducible, declarative workstation configuration
 - consistent environments across multiple machines
 - automated package installation and setup
 - easy onboarding to new systems
@@ -22,13 +20,13 @@ primary goals include:
 
 ## tech
 
-phoenyx currently uses:
+phoenyxos currently uses:
 
-- arch linux
-- niri
-- neovim
+- nixos
+- umbriel
 - noctalia
-- chezmoi
+- neovim
+- doom-emacs
 
 ## features
 
@@ -36,7 +34,7 @@ notable features include:
 
 - automated package installation
 - declarative configuration management
-- chezmoi templates that allow differenciating configs for my desktop and laptop
+- gitops with a github repo as the source of truth
 
 ## what i've learned
 
@@ -49,6 +47,6 @@ notable features include:
 
 ## current status
 
-phoenyx is actively maintained and evolves alongside my daily workflow.
+phoenyxos is actively maintained and evolves alongside my daily workflow.
 
 as i discover new tools and refine existing processes, the repository continues to grow as a practical record of how I use linux and automate my workstation setup.
