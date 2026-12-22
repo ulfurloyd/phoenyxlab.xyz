@@ -3,29 +3,49 @@ import Layout from "../../layouts/Layout.astro";
 import { getCollection } from "astro:content";
 
 const projects = await getCollection("projects");
+const retiredProjects = await getCollection("retiredProjects");
 
-projects.sort(
-	(a, b) => a.data.order - b.data.order
-);
+projects.sort((a, b) => a.data.order - b.data.order);
+retiredProjects.sort((a, b) => a.data.order - b.data.order);
 ---
 
 <Layout
-	title="~/projects"
-	description="some of my personal projects"
+    title="~/projects"
+    description="some of my active and retired projects"
 >
-	<h1>~/projects</h1>
+    <h1>~/projects</h1>
 
-	{
-		projects.map((project) => (
-			<article>
-				<h2>
-					<a href={`/projects/${project.id}`}>
-						{project.data.title}
-					</a>
-				</h2>
+    <section>
+        {
+            projects.map((project) => (
+                <article>
+                    <h2>
+                        <a href={`/projects/${project.id}`}>
+                            {project.data.title}
+                        </a>
+                    </h2>
 
-				<p>{project.data.description}</p>
-			</article>
-		))
-	}
+                    <p>{project.data.description}</p>
+                </article>
+            ))
+        }
+    </section>
+
+    <h1>~/.local/share/retired-projects</h1>
+    <section>
+
+        {
+            retiredProjects.map((project) => (
+                <article>
+                    <h2>
+                        <a href={`/projects/${project.id}`}>
+                            {project.data.title}
+                        </a>
+                    </h2>
+
+                    <p>{project.data.description}</p>
+                </article>
+            ))
+        }
+    </section>
 </Layout>

@@ -6,23 +6,26 @@ featured: true
 order: 2
 ---
 
-phoenyxos is my NixOS configuration built with flakes, flake-parts and a modular structure.
+phoenyxos is my personal NixOS configuration built with flakes, flake-parts and a modular structure.
+
+the repository serves as the source of truth for my system configurations, bringing operating system
+settings, user environments, and application configurations together in a reproducible setup.
 
 ## goals
 
 primary goals include:
 
-- reproducible, declarative workstation configuration
+- reproducible and declarative system configurations
+- modular and reusable configuration
 - consistent environments across multiple machines
-- automated package installation and setup
-- easy onboarding to new systems
-- documentation of my workflow and tooling
+- centralized management of system and user configuration
+- reducing manual system configuration and maintenance
 
 ## tech
 
 phoenyxos currently uses:
 
-- nixos
+- nixos + nix flakes
 - umbriel
 - noctalia
 - neovim
@@ -32,21 +35,25 @@ phoenyxos currently uses:
 
 notable features include:
 
-- automated package installation
-- declarative configuration management
-- gitops with a github repo as the source of truth
+- modular configuration through flake-parts
+- declarative system and home-manager configurations
+- host-specific configuration
+- centralized package and application management
+- GitOps-style system configuration updates through Comin
 
 ## what i've learned
 
-- config management
-- infrastructure automation
-- linux system administration
-- shell scripting
-- declarative system design
-- maintaining portable development environments
+- Nix and Nix expression language
+- declarative system configuration
+- managing multi-host configurations
+- functional package management
+- configuration modularity and reuse
+- GitOps concepts and infrastructure automation
 
 ## current status
 
 phoenyxos is actively maintained and evolves alongside my daily workflow.
 
-as i discover new tools and refine existing processes, the repository continues to grow as a practical record of how I use linux and automate my workstation setup.
+the configuration is continuously refined as i explore the Nix ecosystem, improve
+existing modules, and work towards making my environments more reproducible and
+easier to maintain.
